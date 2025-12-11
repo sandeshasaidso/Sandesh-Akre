@@ -1,0 +1,9 @@
+{
+  "name": "UrbanPaws",
+  "description": "AI-powered multimodal assistant for the wellbeing of India’s stray dogs and cats.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
